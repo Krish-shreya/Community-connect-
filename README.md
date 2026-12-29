@@ -44,8 +44,6 @@ Tailwind CSS
 
 Firebase
 
-Google AI Studio
-
 Project Objective
 
 The primary objective of Community Connect is to bridge the communication gap between residents within a neighbourhood and encourage meaningful civic participation.
