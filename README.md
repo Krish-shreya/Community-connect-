@@ -88,6 +88,7 @@ Gated communities and local resident associations.
 Other hyperlocal community networks.
 
 Demo
+App link: https://community-connect-1552.ai.studio
 
 The project includes a sample ward-based demonstration using Jayanagar, Ward 153, Bengaluru, Karnataka.
 
